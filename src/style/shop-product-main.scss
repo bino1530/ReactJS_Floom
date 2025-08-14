@@ -1,0 +1,134 @@
+main .shopping-layout-row {
+    margin-top: 150px;
+  }
+  
+  /* ================== IMAGE ZONE ================== */
+  .shopping-image-col {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .shopping-image-col img {
+    width: 100%;
+    margin: 10px;
+    border-radius: 10px;
+  }
+  
+  .shopping-image-small-col {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+  }
+  
+  .shopping-image-small-col img {
+    width: 100%;
+    max-height: 100px;
+    margin: 10px 0;
+    border-radius: 10px;
+    cursor: pointer;
+    height: auto;
+  }
+  
+  /* ================== TOPIC SECTION ================== */
+  .shopping-topic h1 {
+    width: 60%;
+  }
+  
+  .shopping-topic p {
+    width: 90%;
+  }
+  
+  /* ================== SIZE SELECT ================== */
+  .select-size-item {
+    display: flex;
+    justify-content: flex-start;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    gap: 10px;
+  }
+  
+  .select-size-image {
+    flex-shrink: 0;
+    width: 150px;
+    text-align: center;
+  }
+  
+  .select-size-image img {
+    width: 90%;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  
+  .select-size-image p {
+    margin: 10px 0;
+  }
+  
+  /* ================== ADD TO CART ================== */
+  .add-to-cart {
+    justify-content: flex-start;
+    color: var(--button_color);
+    font-weight: bold;
+    text-align: center;
+    padding: 10px 25px;
+    border-radius: 10px;
+    border: 2px solid var(--button_color);
+    width: 50%;
+    margin-top: 20px;
+    transition: transform 0.3s, color 0.3s, background-color 0.3s ease-in-out;
+    cursor: pointer;
+  }
+  
+  .add-to-cart:hover {
+    background-color: var(--button_color);
+    color: white;
+  }
+  
+  /* ================== SUBCRIPTIONS ================== */
+  .subcriptions {
+    padding: 0;
+  }
+  
+  .subcriptions-content {
+    padding: 0;
+  }
+  
+  .subcriptions-content li {
+    list-style: disc !important;
+    margin: 20px 0;
+  }
+  
+  /* ================== QUANTITY ================== */
+  .quantity-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 15px 0;
+  }
+  
+  .qty-btn {
+    padding: 8px 12px;
+    border: none;
+    background-color: #333;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 4px;
+    font-size: 18px;
+    transition: background-color 0.2s ease;
+  }
+  
+  .qty-btn:hover {
+    background-color: #555;
+  }
+  
+  .qty-input {
+    width: 50px;
+    text-align: center;
+    padding: 6px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+  }
+  
